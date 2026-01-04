@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"srinivas","email":"chakri.ch0125@gmail.com"},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/strictDateSlicer8B90269D7229478CBA43FE302D7BCB8A.pbiviz.json"
+			}
+		],
+		"visual": {"name":"strictDateSlicer","displayName":"strictDateSlicer","guid":"strictDateSlicer8B90269D7229478CBA43FE302D7BCB8A","visualClassName":"Visual","version":"1.0.0.0","description":"A custom date slicer","supportUrl":"https://www.google.com","gitHubUrl":"https://www.google.com"},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}

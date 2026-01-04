@@ -1,0 +1,102 @@
+@import (less) "../node_modules/flatpickr/dist/flatpickr.css";
+@import (less) "../node_modules/nouislider/dist/nouislider.css"; /* Import Slider CSS */
+
+.date-slicer-container {
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    flex-direction: column; /* Stack inputs and slider vertically */
+    gap: 10px; /* Space between inputs and slider */
+    padding: 10px;
+    background-color: transparent !important;
+    min-height: 350px; 
+}
+
+/* Container for the Top Row (Inputs + Icon) */
+.controls-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Only the Input Groups should be white */
+.input-group {
+    display: flex;
+    align-items: center;
+    border: 1px solid #d1d1d1;
+    border-radius: 4px;
+    background: #fff;
+    padding: 0 4px;
+    height: 32px;
+}
+
+.date-input {
+    border: none;
+    outline: none;
+    width: 75px; 
+    font-size: 13px;
+    text-align: center;
+    color: #333;
+    padding: 4px;
+    background: transparent;
+}
+
+.calendar-icon, .clear-icon {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: #666;
+    padding-left: 4px;
+}
+
+.separator {
+    color: #666;
+    font-weight: bold;
+}
+
+/* --- SLIDER STYLING --- */
+.slider-container {
+    width: 100%; /* Full width */
+    padding: 0 5px; /* Slight padding */
+}
+
+.noUi-target {
+    height: 6px; /* Thinner bar */
+    border: none;
+    box-shadow: none;
+    background: #e0e0e0;
+}
+
+.noUi-connect {
+    background: #2b84e6; /* Power BI Blue for the selected range */
+}
+
+.noUi-handle {
+    height: 16px;
+    width: 16px;
+    top: -5px;
+    right: -8px; /* Fix alignment */
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid #2b84e6;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    cursor: grab;
+}
+
+.noUi-handle:before, .noUi-handle:after {
+    display: none; /* Remove the default lines inside the handle */
+}
+
+/* --- CALENDAR FIXES --- */
+.flatpickr-calendar {
+    width: 310px !important;
+    font-size: 12px;
+    transform: scale(0.9);
+    transform-origin: top left;
+    margin-top: 5px !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+}
+
+.flatpickr-day {
+    height: 28px;
+    line-height: 28px;
+}
